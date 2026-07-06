@@ -1,0 +1,170 @@
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  html { font-size: 14px; }
+}
+
+body {
+  margin: 0; padding: 0;
+  background: #f8fafc;
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ── Layout ── */
+.ant-layout-sider .ant-layout-sider-children {
+  display: flex;
+  flex-direction: column;
+}
+
+.ant-layout-sider .ant-menu {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* ── Light menu styles ── */
+.light-menu .ant-menu-item {
+  border-radius: 8px !important;
+  margin: 2px 0 !important;
+  color: #475569 !important;
+  transition: all 0.2s ease !important;
+}
+
+.light-menu .ant-menu-item:hover {
+  background: #eef2ff !important;
+  color: #4f46e5 !important;
+}
+
+.light-menu .ant-menu-item.ant-menu-item-selected {
+  background: #eef2ff !important;
+  color: #4f46e5 !important;
+  font-weight: 600;
+}
+
+/* ── Transitions ── */
+a, button, .ant-btn, .ant-card-hoverable, .ant-menu-item, .ant-tag {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* ── Cards ── */
+.ant-card {
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  border: 1px solid #e2e8f0 !important;
+  transition: box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.ant-card-hoverable:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06) !important;
+  transform: translateY(-1px);
+}
+
+/* ── Buttons ── */
+.ant-btn-primary {
+  box-shadow: 0 2px 6px rgba(79,70,229,0.2) !important;
+}
+
+.ant-btn-primary:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(79,70,229,0.3) !important;
+}
+
+/* ── Inputs ── */
+.ant-input:focus,
+.ant-input-focused,
+.ant-input-affix-wrapper:focus,
+.ant-input-affix-wrapper-focused {
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.12) !important;
+}
+
+.ant-input-affix-wrapper:hover,
+.ant-input:hover {
+  border-color: #818cf8 !important;
+}
+
+/* ── Typing cursor ── */
+.typing-cursor::after {
+  content: "▊";
+  animation: blink-cursor 0.8s infinite;
+  color: #4f46e5;
+  font-weight: bold;
+}
+
+@keyframes blink-cursor {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* ── Typing dots ── */
+.typing-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #94a3b8;
+  display: inline-block;
+  animation: bounce-dot 1.2s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes bounce-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-6px); opacity: 1; }
+}
+
+/* ── Fade animations ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.35s ease-out both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 0.25s ease-out both;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 5px; height: 5px;
+}
+
+::-webkit-scrollbar-track { background: transparent; }
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .page-container { padding: 12px !important; }
+}
+@media (max-width: 576px) {
+  .page-container { padding: 8px !important; }
+}
+
+/* ── Demo button glow ── */
+.demo-btn-glow {
+  animation: demo-glow 2s ease-in-out infinite;
+}
+
+@keyframes demo-glow {
+  0%, 100% { box-shadow: 0 2px 8px rgba(79,70,229,0.2); }
+  50% { box-shadow: 0 4px 16px rgba(79,70,229,0.4); }
+}
+
+/* ── History item hover ── */
+.history-item:hover {
+  background: #f1f5f9 !important;
+}
